@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Next Generation</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+}
+
+/* Header */
+header{
+    padding:20px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:20px;
+    font-weight:bold;
+}
+
+.nav a{
+    color:#aaa;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:14px;
+}
+
+/* Blog Section */
+.blog{
+    padding:60px;
+}
+
+.blog h2{
+    font-size:14px;
+    color:#aaa;
+    margin-bottom:30px;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.card{
+    width:300px;
+    height:400px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.card:nth-child(1){
+    background:#e5e5e5;
+    color:#000;
+}
+
+.card:nth-child(2){
+    background:linear-gradient(180deg,#7f3bff,#5f00ff);
+}
+
+.card:nth-child(3){
+    background:#0c1f33;
+}
+
+/* Read Button */
+.read-btn{
+    margin-top:20px;
+}
+
+.read-btn button{
+    padding:6px 12px;
+    background:#333;
+    color:#fff;
+    border:none;
+    cursor:pointer;
+}
+
+/* Footer */
+footer{
+    padding:80px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-start;
+}
+
+.subscribe{
+    display:flex;
+    gap:10px;
+}
+
+.subscribe input{
+    padding:10px;
+    width:250px;
+    background:#111;
+    border:1px solid #333;
+    color:#fff;
+}
+
+.subscribe button{
+    padding:10px 20px;
+    background:#555;
+    border:none;
+    color:#fff;
+}
+
+.footer-links{
+    display:flex;
+    gap:80px;
+}
+
+.footer-links div{
+    font-size:14px;
+    color:#aaa;
+}
+
+.footer-links h4{
+    margin-bottom:10px;
+    color:#fff;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Next Generation</div>
+    <div class="nav">
+        <a href="#">Home</a>
+        <a href="#">Blog</a>
+        <a href="#">About</a>
+    </div>
+</header>
+
+<section class="blog">
+    <h2>Blog ▸ What's new?</h2>
+ <center>
+    <div class="cards">
+        <img style="width: 266px;" src="./Rectangle.png" alt="">
+        <div class="card"><img src="./Combined Shape.png" alt=""></div>
+        <div class="card"><img src="./Group.png" alt=""></div>
+    </div>
+    </center>
+
+    <div class="read-btn">
+        <button>Read all</button>
+    </div>
+</section>
+
+<footer>
+    <div class="subscribe">
+        <input type="email" placeholder="Enter your email">
+        <button>Subscribe</button>
+    </div>
+
+    <div class="footer-links">
+        <div>
+            <h4>Info</h4>
+            <p>Product</p>
+            <p>About</p>
+            <p>Blog</p>
+        </div>
+
+        <div>
+            <h4>Company</h4>
+            <p>Careers</p>
+            <p>Media</p>
+        </div>
+
+        <div>
+            <h4>Legal</h4>
+            <p>Privacy</p>
+            <p>Terms</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
